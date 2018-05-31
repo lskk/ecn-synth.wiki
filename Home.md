@@ -4,9 +4,11 @@ Synthesizes low-cost dense seismic accelerometer network signals from seismomete
 
 ## Panyaungan 2018 earthquake
 
-Wilber 3 these stations to contain BHZ signals:
+Wilber 3 gives these stations to contain BHZ signals:
 
 1. GE.BBJI 1.74deg BHZ,BHE,BHN
+2. ...
+3. GE.BKNI 8.76deg BHZ,BHE,BHN
 
 The visualization is not accurate??? Some stations that have signals are not shown.
 
