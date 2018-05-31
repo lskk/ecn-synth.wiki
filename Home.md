@@ -7,6 +7,8 @@ Synthesizes low-cost dense seismic accelerometer network signals from seismomete
 Wilber 3 gives these stations to contain BHZ signals:
 
 1. GE.BBJI 1.74deg BHZ,BHE,BHN
+2. AU.XMI 3.26deg BHZ,BHE,BHN
+3. AU.XMIS 3.30deg BHZ,BHE,BHN
 2. ...
 3. GE.BKNI 8.76deg BHZ,BHE,BHN
 
