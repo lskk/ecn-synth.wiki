@@ -4,6 +4,18 @@ Synthesizes low-cost dense seismic accelerometer network signals from seismomete
 
 ## Panyaungan 2018 earthquake
 
+Wilber 3 these stations to contain BHZ signals:
+
+1. GE.BBJI 1.74deg BHZ,BHE,BHN
+
+The visualization is not accurate???
+
+1. GE.SMRI 4.49deg BHZ,BHE,BHN
+2. GE.UGM 5deg BHZ,BHE,BHN
+3. MS.BTDF 9deg BHZ,BHE,BHN
+4. GE.BKNI 9deg BHZ,BHE,BHN
+5. MY.SBM 12deg BHZ,BHE,BHN
+
 `mseedinfo` on `panyaungan2018` gives me:
 
 ```
